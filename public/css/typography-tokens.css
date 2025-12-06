@@ -1,0 +1,26 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --rr-stretch-font-link-navigation: 100%;
+  --rr-stretch-font-heading-title1: 100%;
+  --rr-stretch-font-heading-title2: 100%;
+  --rr-stretch-font-heading-title3: 100%;
+  --rr-weight-font-link-navigation: 500;
+  --rr-weight-font-heading-title1: 700;
+  --rr-weight-font-heading-title2: 700;
+  --rr-weight-font-heading-title3: 700;
+  --rr-size-font-link-navigation: 1rem;
+  --rr-size-font-heading-title1: 2.25rem;
+  --rr-size-font-heading-title2: 1.5rem;
+  --rr-size-font-heading-title3: 1.25rem;
+  --rr-line-height-font-link-navigation: 1.1875rem;
+  --rr-line-height-font-heading-title1: 2.625rem;
+  --rr-line-height-font-heading-title2: 1.75rem;
+  --rr-line-height-font-heading-title3: 1.5rem;
+  --rr-typography-link-navigation: normal 500 1rem/1.1875rem "Nunito Sans, sans-serif";
+  --rr-typography-heading-title1: normal 700 2.25rem/2.625rem "Nunito Sans, sans-serif";
+  --rr-typography-heading-title2: normal 600 1.5rem/1.75rem "Nunito Sans, sans-serif";
+  --rr-typography-heading-title3: normal 600 1.25rem/1.5rem "Nunito Sans, sans-serif";
+}

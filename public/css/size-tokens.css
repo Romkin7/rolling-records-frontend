@@ -1,0 +1,36 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --rr-size-dimension-border-radius-rounded-0: 0;
+  --rr-size-dimension-border-radius-rounded-1: 0.125rem;
+  --rr-size-dimension-border-radius-rounded-2: 0.25rem;
+  --rr-size-dimension-border-radius-rounded-3: 0.5rem;
+  --rr-size-dimension-border-radius-rounded-4: 1rem;
+  --rr-size-dimension-border-radius-rounded-5: 2rem;
+  --rr-size-dimension-border-radius-rounded-circle: 50%;
+  --rr-size-dimension-border-radius-rounded-pill: 50rem;
+  --rr-size-dimension-border-0: 0;
+  --rr-size-dimension-border-1: 0.0625rem;
+  --rr-size-dimension-border-2: 0.125rem;
+  --rr-size-dimension-border-3: 0.1875rem;
+  --rr-size-dimension-border-4: 0.25rem;
+  --rr-size-dimension-border-5: 0.375rem;
+  --rr-size-dimension-border-6: 0.5rem;
+  --rr-size-dimension-spacing-0: 0;
+  --rr-size-dimension-spacing-1: 0.25rem;
+  --rr-size-dimension-spacing-2: 0.5rem;
+  --rr-size-dimension-spacing-3: 0.75rem;
+  --rr-size-dimension-spacing-4: 1rem;
+  --rr-size-dimension-spacing-5: 1.5rem;
+  --rr-size-dimension-spacing-6: 2rem;
+  --rr-size-dimension-spacing-7: 2.5rem;
+  --rr-size-dimension-spacing-8: 3rem;
+  --rr-size-dimension-spacing-9: 4rem;
+  --rr-size-breakpoint-xs: 0em;
+  --rr-size-breakpoint-sm: 37.5em;
+  --rr-size-breakpoint-md: 60em;
+  --rr-size-breakpoint-lg: 80em;
+  --rr-size-breakpoint-xl: 120em;
+}

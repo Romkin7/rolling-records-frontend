@@ -1,0 +1,32 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --rr-color-brand-primary: rgb(40, 42, 60);
+  --rr-color-brand-secondary: rgb(121, 73, 136);
+  --rr-color-brand-tertiary: rgb(251, 240, 255);
+  --rr-color-text-dark: rgb(40, 42, 60);
+  --rr-color-text-medium: rgb(121, 73, 136);
+  --rr-color-text-light: rgb(246, 247, 249);
+  --rr-color-background-dark: rgb(40, 42, 60);
+  --rr-color-background-medium: rgb(246, 247, 249);
+  --rr-color-background-light: rgb(255, 255, 255);
+  --rr-color-border-primary: rgb(40, 42, 60);
+  --rr-color-border-secondary: rgb(246, 247, 249);
+  --rr-color-button-dark: rgb(75, 0, 130);
+  --rr-color-button-medium: rgb(251, 240, 255);
+  --rr-color-button-light: rgb(255, 255, 255);
+  --rr-color-button-disabled: rgb(238, 238, 238);
+  --rr-color-link-dark: rgb(75, 0, 130);
+  --rr-color-link-medium: rgb(121, 73, 136);
+  --rr-color-link-light: rgb(255, 255, 255);
+  --rr-color-semantic-success: rgb(0, 175, 86);
+  --rr-color-semantic-error: rgb(190, 0, 64);
+  --rr-color-semantic-warning: rgb(255, 127, 80);
+  --rr-color-shadow-default: rgb(44, 39, 97);
+  --rr-color-integrations-klarna: rgb(255, 178, 199);
+  --rr-color-integrations-paypal: rgb(31, 94, 187);
+  --rr-color-integrations-paytrail: rgb(229, 46, 134);
+  --rr-color-integrations-spotify: rgb(29, 208, 94);
+}

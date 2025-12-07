@@ -1,18 +1,10 @@
 import { createApp } from 'vue'
 import router from './router'
-
+// Vue App
+import App from './App.vue'
+// Plugins
 // Vuetify
 import 'vuetify/styles'
-import { createVuetify } from 'vuetify'
-import * as components from 'vuetify/components'
-import * as directives from 'vuetify/directives'
-
-// Components
-import App from './App.vue'
-
-const vuetify = createVuetify({
-  components,
-  directives,
-})
+import vuetify from './plugins/vuetify'
 
 createApp(App).use(router).use(vuetify).mount('#app')

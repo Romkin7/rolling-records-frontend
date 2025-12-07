@@ -43,6 +43,7 @@ import { RouterLink } from 'vue-router'
 </template>
 
 <style scoped>
+.v-app-bar.v-toolbar,
 .navbar {
   background-color: var(--rr-color-brand-primary);
   color: var(--rr-color-link-light);

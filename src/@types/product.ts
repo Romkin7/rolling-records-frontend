@@ -4,13 +4,18 @@ import type { Genre } from './genre'
 export type Format = 'lp' | "7'" | 'cd' | "12'" | 'kasetti' | 'lahjakortti' | 'palvelu'
 
 export interface Product {
-  artist: string
-  album: string
+  _id: string
+  title: string
+  name: string
+  edition?: string
+  fullname: string
+  description?: string
   cover: string
   unit_price: number
-  year: number
-  label: string
+  year?: number
+  label?: string
   format: Format
   category: Category
   genre: Genre
+  tracklist?: string[]
 }

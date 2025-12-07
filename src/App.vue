@@ -8,10 +8,15 @@ import Navbar from './components/Navbar/rr-navbar.vue'
   <v-app>
     <v-layout style="flex-direction: column">
       <Navbar />
-      <v-main><RouterView /></v-main>
+      <!-- Outputs router views -->
+      <v-main class="main"><RouterView /></v-main>
       <Footer />
     </v-layout>
   </v-app>
 </template>
 
-<style scoped></style>
+<style scoped>
+.main {
+  min-height: 100vh;
+}
+</style>

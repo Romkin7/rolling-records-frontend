@@ -3,9 +3,11 @@ import type { Product } from '@/@types/product'
 import { getProduct } from '@/router/api/getProduct'
 import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
+import Button from '@/components/Button/rr-button.vue'
+import { useCartStore } from '@/stores/cart'
 
 const route = useRoute()
-
+const cartStore = useCartStore()
 const loading = ref(false)
 const product = ref<Product | null>(null)
 const error = ref<Error | null>(null)
@@ -92,10 +94,20 @@ async function fetchData(id: string) {
             <v-list-item-subtitle>{{ product.edition }}</v-list-item-subtitle></v-list-item
           >
         </v-list>
-        <v-btn color="primary"><v-icon icon="mdi-cart-plus" /> - {{ product.unit_price }} €</v-btn>
+        <Button
+          :color="'success'"
+          :rounded="true"
+          :size="'large'"
+          v-on:click="cartStore.addToCart(product)"
+          ><v-icon icon="mdi-cart-plus" /> {{ product.unit_price }} €</Button
+        >
       </v-col>
     </v-row>
   </v-container>
 </template>
 
-<style scoped></style>
+<style scoped>
+.v-list-item-subtitle {
+  color: var(--rr-color-text-dark) !important;
+}
+</style>

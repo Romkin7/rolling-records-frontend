@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
+import CartView from '@/views/rr-cart-view.vue'
 import CookiesPolicyView from '@/views/static/rr-cookies-policy-view.vue'
 import CustomerServiceView from '@/views/static/rr-customer-service-view.vue'
 import HomeView from '@/views/rr-landing-view.vue'
@@ -18,6 +19,10 @@ const routes = [
   {
     path: '/products/:id',
     component: ProductView,
+  },
+  {
+    path: '/cart',
+    component: CartView,
   },
   /** static views */
   { path: '/cookies-policy', component: CookiesPolicyView },

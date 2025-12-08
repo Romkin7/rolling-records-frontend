@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
+import { useCartStore } from '@/stores/cart'
+const cartStore = useCartStore()
 </script>
 
 <template>
@@ -36,8 +38,13 @@ import { RouterLink } from 'vue-router'
     <v-btn text
       ><RouterLink to="/products?category=oheistarvikkeet">Oheistarvikkeet</RouterLink></v-btn
     >
+    <v-btn text
+      ><RouterLink to="/cart"
+        ><v-icon icon="mdi-cart" /> {{ cartStore.items.length }}</RouterLink
+      ></v-btn
+    >
     <template v-slot:append>
-      <v-app-bar-nav-icon></v-app-bar-nav-icon>
+      <v-app-bar-nav-icon class="d-md-none"></v-app-bar-nav-icon>
     </template>
   </v-app-bar>
 </template>

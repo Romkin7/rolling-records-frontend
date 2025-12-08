@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import type { Product } from '@/@types/product'
+import { useCartStore } from '@/stores/cart'
 import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { getProducts } from '@/router/api/getProducts.js'
 import ProductCard from '@/components/ProductCard/rr-product-card.vue'
 
 const route = useRoute()
+const cartStore = useCartStore()
 
 const loading = ref(false)
 const products = ref<Product[] | null>(null)
@@ -40,7 +42,7 @@ async function fetchData() {
         <v-alert type="info">Ei tuotteita näytettäväksi.</v-alert>
       </v-col>
       <v-col v-else v-for="product in products" :key="product._id" cols="12" sm="6" md="4" lg="3">
-        <ProductCard :product="product" />
+        <ProductCard :product="product" v-on:click="cartStore.addToCart(product)" />
       </v-col>
     </v-row>
   </v-container>

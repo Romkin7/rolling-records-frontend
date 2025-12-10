@@ -4,6 +4,7 @@ import { useCartStore } from '@/stores/cart'
 import { computed } from 'vue'
 const cartStore = useCartStore()
 const items = computed(() => cartStore.items)
+const totalPrice = computed(() => cartStore.getTotalPrice())
 </script>
 
 <template>
@@ -26,7 +27,7 @@ const items = computed(() => cartStore.items)
           </v-banner-actions>
         </v-card>
         <v-card>
-          <v-card-title>Yhteensä: {{ cartStore.getTotalPrice() }} €</v-card-title>
+          <v-card-title>Yhteensä: {{ totalPrice }} €</v-card-title>
         </v-card>
         <v-card>
           <v-card-title>Maksu</v-card-title>
@@ -47,7 +48,7 @@ const items = computed(() => cartStore.items)
                   />
                 </svg>
               </span>
-              Maksa PayPalilla {{ cartStore.getTotalPrice() }} €</Button
+              Maksa PayPalilla {{ totalPrice }} €</Button
             >
           </v-card-text>
         </v-card>

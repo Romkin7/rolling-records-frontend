@@ -1,28 +1,28 @@
 <script lang="ts" setup>
+import clsx from 'clsx'
 export interface ButtonProps {
   variant?: 'elevated' | 'flat' | 'tonal' | 'text' | 'outlined'
   size?: 'small' | 'medium' | 'large'
   rounded?: boolean
-  color?: 'primary' | 'secondary' | 'success' | 'error' | 'info' | 'warning' | 'error'
+  color?: 'primary' | 'secondary' | 'success' | 'error' | 'info' | 'warning' | 'error' | 'paypal'
   disabled?: boolean
 }
-const props = defineProps<ButtonProps>()
+const { size, color, variant, disabled, rounded } = defineProps<ButtonProps>()
+const classes = clsx('rr-button', {
+  'rr-button': true,
+  [size || 'medium']: size,
+  [color || 'primary']: color,
+  pill: rounded,
+  ['disabled']: disabled,
+})
 </script>
 
 <template>
   <v-btn
-    :variant="props.variant || 'elevated'"
-    :color="props.color || 'primary'"
-    :disabled="props.disabled || false"
-    :class="[
-      'rr-button',
-      { error: props.color === 'error' },
-      { success: props.color === 'success' },
-      { pill: props.rounded === true },
-      { large: props.size === 'large' },
-      { small: props.size === 'small' },
-      { medium: props.size === 'medium' },
-    ]"
+    :variant="variant || 'elevated'"
+    :color="color || 'primary'"
+    :disabled="disabled || false"
+    :class="classes"
   >
     <slot />
   </v-btn>
@@ -55,11 +55,16 @@ const props = defineProps<ButtonProps>()
   border-radius: var(--rr-size-dimension-border-radius-rounded-pill);
 }
 
-.rr-button.pill .rr-button.success {
+.rr-button.success {
   background-color: var(--rr-color-semantic-success) !important;
 }
 
 .rr-button.error {
   background-color: var(--rr-color-semantic-error) !important;
+}
+
+.rr-button.paypal {
+  background-color: var(--rr-color-integrations-paypal) !important;
+  color: var(--rr-color-link-light) !important;
 }
 </style>

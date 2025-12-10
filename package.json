@@ -23,12 +23,14 @@
     "style-dictionary-build-typography": "node ./styleDictionary/build-typography.js"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
     "pinia": "^3.0.4",
     "vue": "^3.5.25",
     "vue-router": "^4.6.3",
     "vuetify": "^3.11.2"
   },
   "devDependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
     "@mdi/font": "^7.4.47",
     "@playwright/test": "^1.57.0",
     "@tsconfig/node24": "^24.0.3",
@@ -46,7 +48,6 @@
     "eslint-plugin-vue": "~10.5.1",
     "jiti": "^2.6.1",
     "jsdom": "^27.2.0",
-    "material-design-icons-iconfont": "^6.7.0",
     "npm-run-all2": "^8.0.4",
     "prettier": "3.6.2",
     "style-dictionary": "^5.1.1",
